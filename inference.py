@@ -123,7 +123,7 @@ async def main():
     
     try:
         # Load environment directly
-        from core.env import Env as VichaarEnv
+        from env.env import Env as VichaarEnv
         env = VichaarEnv()
         
         for task_name in TASKS:

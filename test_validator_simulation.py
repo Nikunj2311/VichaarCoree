@@ -90,7 +90,7 @@ def test_full_pipeline():
     print("TEST 2: Full environment pipeline (reset → step → grade)")
     print("=" * 60)
     
-    from core.env import Env
+    from env.env import Env
     
     with open("openenv.yaml", "r") as f:
         manifest = yaml.safe_load(f)

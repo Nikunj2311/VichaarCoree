@@ -2,8 +2,8 @@
 import sys
 sys.path.insert(0, ".")
 
-from core.env import Env
-from tasks.grader import grade_easy, grade_medium, grade_hard, grade_adversarial, grade_chaotic
+from env.env import Env
+from tasks.graders import grade_easy, grade_medium, grade_hard, grade_adversarial, grade_chaotic
 
 TASKS = ["easy", "medium", "hard", "adversarial", "chaotic"]
 GRADERS = {

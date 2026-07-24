@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-agent-profit: #3b82f6;
+  --color-agent-ethics: #10b981;
+  --color-agent-pr: #a855f7;
+  --color-agent-legal: #06b6d4;
+  --color-agent-risk: #f97316;
+  --color-agent-human: #6b7280;
+}
+
+body {
+  background-color: #f5f1ea;
+  color: #1a1a1a;
+}
